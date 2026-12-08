@@ -1,3 +1,7 @@
+### 1.2.2: 2026-12-08
+
+* Fix leaked connections hanging the server
+
 ### 1.2.1: 2026-10-03
 
 * Fix adding to and removing from the watchlist
